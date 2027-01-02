@@ -1,6 +1,6 @@
 {
   "id": "./",
-  "name": "AETHERIA — 天空の魔導学院",
+  "name": "AETHERIA — 明日へ流れる水",
   "short_name": "AETHERIA",
   "lang": "ja",
   "start_url": "./",
@@ -11,9 +11,15 @@
   "theme_color": "#14283e",
   "icons": [
     {
-      "src": "./icon.svg",
-      "sizes": "any",
-      "type": "image/svg+xml",
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
       "purpose": "any"
     }
   ]
